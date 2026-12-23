@@ -1,0 +1,85 @@
+/* WATAR ERP – unified administration screens refresh */
+:root{--watar-red:#8b1a1a;--watar-red2:#b52b25;--watar-blue:#2786b8;--watar-green:#16834b;--watar-border:#eadada;--watar-soft:#fff7f7;--watar-bg:#f7f7f8}
+body:has(aside.fixed) {background:var(--watar-bg)!important;color:#242424}
+body:has(aside.fixed) aside.fixed{width:250px!important;background:#fff!important;border-left:1px solid #e8e1e1!important;box-shadow:0 3px 18px #3210100a!important}
+body:has(aside.fixed) aside.fixed>div:first-child{background:linear-gradient(180deg,#fff8f8,#fff)!important;border-bottom:1px solid var(--watar-border)!important;padding:22px 18px!important}
+body:has(aside.fixed) aside.fixed nav{padding:12px!important;gap:5px!important}
+body:has(aside.fixed) aside.fixed nav button{min-height:43px!important;border-radius:12px!important;padding:10px 13px!important;font-size:13px!important;justify-content:flex-start!important}
+body:has(aside.fixed) aside.fixed nav button:hover{background:#fff2f2!important}
+body:has(aside.fixed) aside.fixed nav button[class*="bg-[#FFF0F0]"]{background:#fff0f0!important;border-right:4px solid var(--watar-red)!important;color:var(--watar-red)!important}
+body:has(aside.fixed) aside.fixed>div:last-child{background:#fff!important;border-top:1px solid var(--watar-border)!important;padding:14px!important}
+body:has(aside.fixed) header.sticky{height:62px!important;background:linear-gradient(100deg,#8b1a1a,#b52b25)!important;box-shadow:0 3px 12px #4a101014!important}
+body:has(aside.fixed) main{max-width:none!important;width:100%!important;padding:26px clamp(16px,2.4vw,38px)!important}
+body:has(aside.fixed) main h1,body:has(aside.fixed) main h2,body:has(aside.fixed) main h3{color:#242424;letter-spacing:-.2px}
+body:has(aside.fixed) main h1,body:has(aside.fixed) main h2{font-weight:900!important}
+body:has(aside.fixed) main .bg-white{border-color:#eee5e5!important}
+body:has(aside.fixed) main .rounded-2xl,body:has(aside.fixed) main .rounded-xl{border-radius:15px!important}
+body:has(aside.fixed) main .shadow-sm{box-shadow:0 3px 16px rgba(40,15,15,.045)!important}
+body:has(aside.fixed) main input:not([type=checkbox]):not([type=radio]),body:has(aside.fixed) main select,body:has(aside.fixed) main textarea{min-height:40px;border:1px solid #dedede!important;border-radius:10px!important;background:#fff!important;padding:9px 12px!important;font-size:13px!important;outline:none!important;transition:border-color .15s,box-shadow .15s}
+body:has(aside.fixed) main input:focus,body:has(aside.fixed) main select:focus,body:has(aside.fixed) main textarea:focus{border-color:#b52b25!important;box-shadow:0 0 0 3px #b52b2514!important}
+body:has(aside.fixed) main button{border-radius:9px!important;font-weight:800!important;transition:transform .15s,filter .15s,box-shadow .15s}
+body:has(aside.fixed) main button:hover{filter:brightness(.97)}
+body:has(aside.fixed) main button:active{transform:translateY(1px)}
+body:has(aside.fixed) main table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid #eee5e5;border-radius:12px;overflow:hidden}
+body:has(aside.fixed) main thead th{background:#f7f2f2!important;color:#7d2020!important;font-weight:900!important;border-bottom:1px solid #e7d7d7!important;padding:13px 11px!important;white-space:nowrap}
+body:has(aside.fixed) main tbody td{padding:12px 11px!important;border-bottom:1px solid #f0eeee!important;font-size:12px!important}
+body:has(aside.fixed) main tbody tr:last-child td{border-bottom:0!important}
+body:has(aside.fixed) main tbody tr:hover{background:#fffafa!important}
+body:has(aside.fixed) main label{font-weight:700;color:#555}
+body:has(aside.fixed) main .grid{align-items:stretch}
+body:has(aside.fixed) main [class*=border-t-4]{border-radius:14px!important}
+body:has(aside.fixed) main .bg-\[\#FFF0F0\]{background:#fff0f0!important}
+body:has(aside.fixed) main .text-\[\#8B1A1A\]{color:var(--watar-red)!important}
+body:has(aside.fixed) main .bg-\[\#8B1A1A\]{background:var(--watar-red)!important}
+body:has(aside.fixed) main .bg-\[\#C0392B\]{background:var(--watar-red2)!important}
+body:has(aside.fixed) main .bg-green-600,body:has(aside.fixed) main .bg-\[\#16834b\]{background:var(--watar-green)!important}
+body:has(aside.fixed) main .bg-blue-600{background:var(--watar-blue)!important}
+body:has(aside.fixed) main .overflow-x-auto{border-radius:12px}
+body:has(aside.fixed) main .space-y-6>div,body:has(aside.fixed) main .space-y-5>div{scroll-margin-top:80px}
+@media(max-width:1023px){body:has(aside.fixed) aside.fixed{width:min(290px,86vw)!important}body:has(aside.fixed) main{padding:18px 12px!important}}
+@media(max-width:640px){body:has(aside.fixed) header.sticky{padding-inline:12px!important}body:has(aside.fixed) main table{min-width:760px}body:has(aside.fixed) main input,body:has(aside.fixed) main select{max-width:100%}}
+
+
+/* Responsive layout improvements: preserve the original WATAR design */
+*,*::before,*::after{box-sizing:border-box}
+html{width:100%;max-width:100%;overflow-x:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{width:100%;max-width:100%;min-width:320px;overflow-x:hidden;margin:0}
+#root{width:100%;min-height:100vh;overflow-x:clip}
+img,video,canvas,svg{max-width:100%}
+input,select,textarea,button{font:inherit;max-width:100%}
+button,a{-webkit-tap-highlight-color:transparent}
+main{min-width:0;max-width:100%}
+main .overflow-x-auto{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+main table{max-width:100%}
+main form,main section,main article,main .grid,main .flex{min-width:0}
+main input:not([type=checkbox]):not([type=radio]),main select,main textarea{min-width:0}
+/* Tablet */
+@media (min-width:641px) and (max-width:1023px){
+  body:has(aside.fixed) aside.fixed{width:220px!important}
+  body:has(aside.fixed) main{padding:18px 14px!important;min-width:0}
+  body:has(aside.fixed) main .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+}
+/* Phones */
+@media (max-width:640px){
+  body{font-size:14px}
+  body:has(aside.fixed) aside.fixed{width:min(82vw,280px)!important;max-width:280px!important;z-index:60}
+  body:has(aside.fixed) header.sticky{height:auto!important;min-height:56px;padding:8px 10px!important;gap:8px;flex-wrap:wrap}
+  body:has(aside.fixed) main{width:100%!important;max-width:100%!important;padding:14px 10px!important;margin:0!important}
+  body:has(aside.fixed) main h1{font-size:20px!important;line-height:1.4}
+  body:has(aside.fixed) main h2{font-size:18px!important;line-height:1.4}
+  body:has(aside.fixed) main .grid{grid-template-columns:repeat(1,minmax(0,1fr))!important;gap:12px!important}
+  body:has(aside.fixed) main table{min-width:720px!important;font-size:12px}
+  body:has(aside.fixed) main th,body:has(aside.fixed) main td{white-space:nowrap}
+  body:has(aside.fixed) main input:not([type=checkbox]):not([type=radio]),body:has(aside.fixed) main select,body:has(aside.fixed) main textarea{width:100%;min-height:42px;font-size:16px!important}
+  body:has(aside.fixed) main button{min-height:40px;max-width:100%;white-space:normal}
+  body:has(aside.fixed) main .flex{flex-wrap:wrap}
+  body:has(aside.fixed) main .overflow-x-auto{width:100%;overflow-x:auto}
+  /* Storefront product grids */
+  body:not(:has(aside.fixed)) .grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+  body:not(:has(aside.fixed)) .grid>*{min-width:0;max-width:100%}
+  body:not(:has(aside.fixed)) img{height:auto;max-width:100%}
+  body:not(:has(aside.fixed)) button{max-width:100%;white-space:normal}
+}
+@media (max-width:380px){
+  body:not(:has(aside.fixed)) .grid{grid-template-columns:repeat(1,minmax(0,1fr))!important}
+}
